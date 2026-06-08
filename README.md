@@ -6,7 +6,7 @@ Thirteen years shipping **React, TypeScript, Node.js, and Electron** — and bui
 
 ### What I've built
 
-- 🛠 **Lead engineer on TableCaptain** (PokerAtlas, 2019–2025) — a React + Electron platform live in **30+ poker rooms** across the U.S. and Asia, with a real-time WebSocket layer syncing **450+ in-venue displays** sub-second and zero major downtime over six years. *(Proprietary — [video walkthroughs →](https://aaronlilla.com/#work))*
+- 🛠 **Lead engineer on TableCaptain** (PokerAtlas, 2019–2025) — a React + Electron platform live in **30+ poker rooms** across the U.S. and Asia, with a real-time WebSocket layer syncing **450+ in-venue displays** sub-second and zero major downtime over six years. *(Proprietary — [video walkthroughs →](https://aaronlilla.github.io/#work))*
 - 🎮 **Founder, Afterimage Studio** — self-published **[Spire of Ash](https://store.steampowered.com/app/4450160/Spire_of_Ash/)** on Steam, a commercial roguelite ARPG built end-to-end as a TypeScript + Electron app. Now building **Holoscene** on a TypeScript design studio + a deterministic C# engine with an AI-agent tooling pipeline.
 
 ### Selected projects
@@ -22,4 +22,4 @@ Thirteen years shipping **React, TypeScript, Node.js, and Electron** — and bui
 
 `React` · `TypeScript` · `Node.js` · `Electron` · `Next.js` · `WebSockets` · `PostgreSQL / Supabase` · `Three.js` · `AI / LLM (Claude, OpenAI, MCP)`
 
-📨 [aaronjlilla@gmail.com](mailto:aaronjlilla@gmail.com) · 🌐 [aaronlilla.com](https://aaronlilla.com) · 📄 [Résumé](https://aaronlilla.com/resume.html) · 💼 [LinkedIn](https://www.linkedin.com/in/aaronlilla)
+📨 [aaronjlilla@gmail.com](mailto:aaronjlilla@gmail.com) · 🌐 [aaronlilla.github.io](https://aaronlilla.github.io) · 📄 [Résumé](https://aaronlilla.github.io/resume.html) · 💼 [LinkedIn](https://www.linkedin.com/in/aaronlilla)
